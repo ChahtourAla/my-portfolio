@@ -34,10 +34,20 @@ export default function Page() {
                 text={DATA.description}
               />
             </div>
-            <BlurFade delay={BLUR_FADE_DELAY} className="order-1 md:order-2">
-              <Avatar className="size-24 md:size-32 border rounded-full shadow-lg ring-4 ring-muted">
-                <AvatarImage alt={DATA.name} src={DATA.avatarUrl} />
-                <AvatarFallback>{DATA.initials}</AvatarFallback>
+
+            <BlurFade
+              delay={BLUR_FADE_DELAY}
+              className="order-1 md:order-2 shrink-0"
+            >
+              <Avatar className="h-32 w-28 md:h-44 md:w-40 rounded-2xl border border-border shadow-md">
+                <AvatarImage
+                  alt={DATA.name}
+                  src={DATA.avatarUrl}
+                  className="h-full w-full object-cover object-[center_25%]"
+                />
+                <AvatarFallback className="rounded-2xl">
+                  {DATA.initials}
+                </AvatarFallback>
               </Avatar>
             </BlurFade>
           </div>

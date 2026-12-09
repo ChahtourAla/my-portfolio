@@ -33,7 +33,7 @@ export const DATA = {
     "Full-Stack Web3 & Blockchain Engineer passionate about building decentralized applications, modern software solutions, and exploring Agentic AI.",
   summary:
     "I'm a Full-Stack Web3 & Blockchain Engineer with a passion for building innovative and practical solutions. I specialize in smart contract development, blockchain integration, and creating complete applications, from frontend interfaces to backend services. I'm also exploring Agentic AI and how intelligent agents can be integrated with blockchain and modern applications. I enjoy solving real-world problems, learning new technologies, and turning ideas into scalable solutions.",
-  avatarUrl: "/Portfolio.jpg",
+  avatarUrl: "/ProImage.png",
 
   skills: [
     // Frontend
