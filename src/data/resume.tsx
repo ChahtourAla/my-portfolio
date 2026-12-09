@@ -312,6 +312,92 @@ export const DATA = {
     },
   ],
 
+  leadership: {
+    title: "Blockchain Instructor & Mentor",
+
+    description:
+      "I've led blockchain workshops across Canada, Senegal, and Tunisia, including at ÉTS in Montréal, and provided one-on-one mentoring to individuals interested in blockchain technology and decentralized application development.",
+
+    images: [
+      {
+        src: "/workshops/Ets1.jpeg",
+        alt: "Blockchain workshop at ÉTS in Montréal",
+        caption: "Blockchain Workshop — ÉTS, Montréal, Canada",
+      },
+      {
+        src: "/workshops/Ets2.jpeg",
+        alt: "Blockchain workshop at ÉTS in Montréal",
+        caption: "Blockchain Workshop — ÉTS, Montréal, Canada",
+      },
+      {
+        src: "/workshops/Ets3.jpeg",
+        alt: "Blockchain workshop at ÉTS in Montréal",
+        caption: "Blockchain Workshop — ÉTS, Montréal, Canada",
+      },
+      {
+        src: "/workshops/Senegal1.jpeg",
+        alt: "Blockchain training workshop in Senegal",
+        caption: "Blockchain Training — Senegal",
+      },
+      {
+        src: "/workshops/Senegal2.jpeg",
+        alt: "Blockchain training workshop in Senegal",
+        caption: "Blockchain Training — Senegal",
+      },
+      {
+        src: "/workshops/Senegal3.jpeg",
+        alt: "Blockchain training workshop in Senegal",
+        caption: "Blockchain Training — Senegal",
+      },
+      {
+        src: "/workshops/Senegal4.jpeg",
+        alt: "Blockchain training workshop in Senegal",
+        caption: "Blockchain Training — Senegal",
+      },
+      {
+        src: "/workshops/Senegal5.jpeg",
+        alt: "Blockchain training workshop in Senegal",
+        caption: "Blockchain Training — Senegal",
+      },
+      {
+        src: "/workshops/Tunisia1.jpeg",
+        alt: "Blockchain workshop in Tunisia",
+        caption: "Blockchain Workshop — Tunisia",
+      },
+      {
+        src: "/workshops/Tunisia2.jpeg",
+        alt: "Blockchain workshop in Tunisia",
+        caption: "Blockchain Workshop — Tunisia",
+      },
+      {
+        src: "/workshops/Tunisia3.jpeg",
+        alt: "Blockchain workshop in Tunisia",
+        caption: "Blockchain Workshop — Tunisia",
+      },
+      {
+        src: "/workshops/Tunisia4.jpeg",
+        alt: "Blockchain workshop in Tunisia",
+        caption: "Blockchain Workshop — Tunisia",
+      },
+      {
+        src: "/workshops/Tunisia5.jpeg",
+        alt: "Blockchain workshop in Tunisia",
+        caption: "Blockchain Workshop — Tunisia",
+      },
+    ],
+
+    achievements: [
+      {
+        title: "Sustainability Track Winner",
+        event: "NEARCON IRL Hackathon",
+        year: "2022",
+        description:
+          "Recognized as a winner of the Sustainability Track at NEARCON 2022 for a blockchain-based project focused on sustainability and green technology.",
+        evidenceUrl: "https://devpost.com/software/lightency",
+      },
+    ],
+  },
+
   research: {
     title: "Federated Learning for Carbon Credit Rating",
     period: "September 2025 – Present",
