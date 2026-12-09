@@ -311,6 +311,80 @@ export const DATA = {
       video: "",
     },
   ],
+
+  research: {
+    title: "Federated Learning for Carbon Credit Rating",
+    period: "September 2025 – Present",
+    institution: "École de technologie supérieure (ÉTS)",
+    collaborator: "T-RIZE Fusée Laboratory",
+    collaboratorUrl: "https://fuseelab.github.io/",
+    supervisor: "Prof. Kaiwen Zhang",
+    supervisorUrl: "https://www.etsmtl.ca/en/study-at-ets/professors/kzhang",
+
+    overview:
+      "As part of my Master's research at ÉTS, in collaboration with the T-RIZE research team, I am investigating how federated machine learning can support carbon-credit rating across organizations with different datasets. My work combines machine learning, distributed systems, data analysis, and blockchain-based incentive research.",
+
+    challenge:
+      "Carbon-credit rating agencies use different scoring systems and evaluate different projects. This creates challenges when combining data and training reliable prediction models. My research explores how these ratings can be harmonized, how organizations can collaboratively train models, and how their contributions can be measured and rewarded.",
+
+    methodology: [
+      {
+        title: "Data Collection & Preparation",
+        description:
+          "Collected and processed carbon-credit rating data from Calyx, BeZero, and Sylvera. Resolved overlapping project identities, harmonized agency ratings into three tiers, and prepared project metadata for machine learning.",
+      },
+      {
+        title: "Machine Learning & Federated Training",
+        description:
+          "Developed XGBoost models and evaluated centralized, local, and federated learning approaches. Simulated multiple agencies training collaboratively through model updates and studied the impact of heterogeneous data distributions.",
+      },
+      {
+        title: "Data Augmentation & Model Evaluation",
+        description:
+          "Investigated the use of 16,462 additional Climate Action Data Trust records through pseudo-labeling, confidence filtering, and reliability-aware weighting. Compared model performance using Macro-F1, accuracy, and class-level metrics.",
+      },
+      {
+        title: "Contribution Analysis & Reward Distribution",
+        description:
+          "Developed and evaluated an offline adaptive reward framework using Shapley values and the Gini index. The framework combines basic participation rewards with contribution-based bonuses and measures how participant updates affect model performance.",
+      },
+    ],
+
+    metrics: [
+      {
+        value: "2,995",
+        label: "Human-Rated Projects",
+      },
+      {
+        value: "16,462",
+        label: "Auxiliary CADT Records",
+      },
+      {
+        value: "0.7036",
+        label: "Centralized Macro-F1",
+      },
+      {
+        value: "0.5542",
+        label: "Federated Macro-F1",
+      },
+    ],
+
+    results:
+      "The experiments showed that centralized XGBoost achieved stronger average predictive performance than agency-based federated training. Reliability-aware filtering recovered much of the performance lost when raw pseudo-labeled CADT records were introduced, reaching a Macro-F1 of 0.5844 compared with 0.5839 for the matched human-only baseline.",
+
+    technologies: [
+      "Python",
+      "XGBoost",
+      "Federated Learning",
+      "Flower-compatible Components",
+      "Pandas",
+      "Scikit-learn",
+      "Pseudo-labeling",
+      "Shapley Values",
+      "Gini Index",
+      "Blockchain",
+    ],
+  },
   hackathons: [
     {
       title: "Hack Western 5",
