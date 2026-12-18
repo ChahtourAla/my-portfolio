@@ -193,11 +193,6 @@ export const DATA = {
       ],
       links: [
         {
-          type: "Website",
-          href: "https://magicui.design",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
           type: "Source",
           href: "https://github.com/ChahtourAla/knowledgeai",
           icon: <Icons.github className="size-3" />,
